@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>slider</title>
+          <!-- bootstrap cdn -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+              <!-- fontawesome cdn -->
+
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+
+
+ <div class="container mb-3 mx-auto p-3" style="max-width:80%; ">
+
+ <div class="d-flex box  p-3 flex-row">
+
+ <div class="d-flex flex-column thumb gap-2 me-3 " style="width: 150px;" id="thumb">
+<img class="rounded-3 img-fluid border border-secondary w-100" src="./images/slide1.webp" alt="slider img" onclick="one()">
+<img class="rounded-3 img-fluid border border-secondary w-100" src="./images/slide2.webp" alt="slider img" onclick="two()">
+<img class="rounded-3 img-fluid border border-secondary w-100" src="./images/slide3.webp" alt="slider img" onclick="three()">
+<img class="rounded-3 img-fluid border border-secondary w-100" src="./images/slide4.webp" alt="slider img" onclick="four()">
+  </div>
+
+  
+<div class=" row ">
+<div class="col-md-6 mx-auto">
+
+<div class="slider ">
+<div class="image ">
+<img class="w-100 rounded-2 " id="img" src="./images/slide1.webp" alt="slider img">
+</div>
+<i class="fa-solid  fa-caret-left" onclick="prev()"></i>
+<i class="fa-solid fa-caret-right" onclick="next()"></i>
+</div>
+</div>
+
+<div class="col-md-6 mx-auto text">
+ <div class="card-body mt-2">
+        <h4 style="color: gray;">AZURE</h4>
+        <h1 style="font-family: serif;font-weight: 900;font-size: 42px;" class="">Mocha Heritage</h1>
+        <i  class="fa-solid fa-star" style="color: rgb(255, 191, 0); "></i>
+        <i class="fa-solid fa-star" style="color: rgb(255, 191, 0);"></i>
+        <i class="fa-solid fa-star" style="color: rgb(255, 191, 0);"></i>
+        <i class="fa-solid fa-star" style="color: rgb(255, 191, 0);"></i>
+        <i class="fa-solid fa-star" style="color: rgb(255, 191, 0);"></i>
+        <em>14 Review</em>
+
+<p class="mt-4 fs-4">Rs.13,450.00 PKR</p>
+
+<p>Shipping and discounts calculated at checkout.</p>
+<p class="mt-3 fs-3">Size :</p>
+<button type="button" class="btn p-3 ms-2 btn-outline-dark">Unstitched</button>
+<button type="button" class="btn p-3 ms-2 btn-outline-dark">XS</button>
+<button type="button" class="btn p-3 ms-2 btn-outline-dark">S</button>
+<button type="button" class="btn p-3 ms-2 btn-outline-dark">M</button>
+<button type="button" class="btn p-3 ms-2 btn-outline-dark">L</button>
+
+<div class="d-grid mt-5 gap-2 col-6 mx-auto">
+
+  <button class="btn btn-dark" type="button">Try it on</button>
+</div>
+
+</div> 
+</div> 
+ 
+</div>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
+
+    <script src="./index.js"></script>
+</body>
+</html>
